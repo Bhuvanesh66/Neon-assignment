@@ -1,0 +1,51 @@
+StudentID,StudentName,Email,Year,DepartmentID,DepartmentName,HeadOfDepartment,CourseID,CourseName,Credits,Grade
+1,Mike Miller,mike.miller1@example.com,1,6,History,Dr. King,1,Intro to Programming,3,A
+2,Alice Johnson,alice.johnson@example.com,2,1,Computer Science,Dr. Smith,1,Intro to Programming,3,B
+2,Alice Johnson,alice.johnson@example.com,2,1,Computer Science,Dr. Smith,2,Data Structures,4,
+3,Alice Hall,alice.hall2@example.com,3,7,Economics,Dr. Clark,4,Calculus I,4,a
+4,Alice Johnson,alice.johnson@example.com,2,1,Computer Science,Dr. Smith,1,Intro to Programming,3,Z
+5,Diana Lee,,3,2,Mathematics,Dr. Brown,6,Physics I,3,C
+6,Nina Allen,nina.allen3@example.com,1,5,Art,Dr. Taylor,7,Modern Art,3,b 
+7,Eve Smith,eve.smith@example.com,5,3,Physics,Dr. Wilson,6,Physics I,3, F
+8,Frank Miller,frank.miller@example.com,1,,,,3,Databases,4,E
+9,George Brown,george.brown@example.com,abc,4,Biology,Dr. Green,2,Data Structures,4,invalid
+10,Rachel Allen,rachel.allen4@example.com,2,4,Biology,Dr. Green,1,Intro to Programming,3,D
+11,ALICE JOHNSON,alice.johnson@example.com,2,1,Computer Science,Dr. Smith,1,Intro to Programming,3,
+12,Rachel Brown,rachel.brown5@example.com,4,2,Mathematics,Dr. Brown,5,Linear Algebra,3,c
+13,Bob Allen,bob.allen6@example.com,4,3,Physics,Dr. Wilson,6,Physics I,3,A
+14,Kevin Brown,kevin.brown7@example.com,2,3,Physics,Dr. Wilson,7,Modern Art,3,g
+15,Laura Johnson,laura.johnson11@example.com,2,1,Computer Science,Dr. Smith,3,Databases,4,B
+16,Laura Johnson,laura.johnson11@example.com,2,1,Computer Science,Dr. Smith,4,Calculus I,4,
+17,Jane Miller,jane.miller10@example.com,2,5,Art,Dr. Taylor,7,Modern Art,3,A
+18,Jane Miller,JANE.MILLER10@EXAMPLE.COM,2,5,Art,Dr. Taylor,1,Intro to Programming,3,b
+19,Kevin Davis,kevin.davis24@example.com,3,7,Economics,Dr. Clark,8,Microeconomics,3,C
+20,Kevin Davis,kevin.davis24@example.com,three,7,Economics,Dr. Clark,2,Data Structures,4,
+21,Quinn Williams,quinn.williams17@example.com,1,6,History,Dr. King,1,Intro to Programming,3,A
+22,Quinn Williams,quinn.williams17@example.com,1,6,History,Dr. King,7,Modern Art,3,d
+23,Tina Smith,tina.smith19@example.com,4,8,Chemistry,Dr. White,6,Physics I,3,F
+24,Tina Smith,tina.smith19@example.com,,8,Chemistry,Dr. White,5,Linear Algebra,3,A
+25,Laura Lee,laura.lee30@example.com,4,1,Computer Science,Dr. Smith,2,Data Structures,4,A
+26,Laura Lee,laura.lee30@example.com,4,1,Computer Science,Dr. Smith,3,Databases,4,
+27,Oscar Davis,oscar.davis34@example.com,2,1,Computer Science,Dr. Smith,1,Intro to Programming,3,e
+28,Oscar Davis,,2,1,Computer Science,Dr. Smith,4,Calculus I,4,B
+29,Nina Johnson,nina.johnson33@example.com,3,5,Art,Dr. Taylor,7,Modern Art,3,C
+30,Nina Johnson,nina.johnson33@example.com,three,5,Art,Dr. Taylor,8,Microeconomics,3,
+8,Mike Miller,,2,,,,3,Databases,4,
+1,ALICE JOHNSON,,abc,6,History,Dr. King,1,Intro to Programming,3, 
+13,Tina Miller,bob.allen6@example.com,3,3,Physics,Dr. Wilson,6,Physics I,3,A
+20,Tina Miller,kevin.davis24@example.com,4,7,Economics,Dr. Clark,2,Data Structures,4,F
+19,Tina Miller,KEVIN.DAVIS24@EXAMPLE.COM,abc,7,Economics,Dr. Clark,8,Microeconomics,3, f
+11,Mike Miller,alice.johnson@example.com,4,1,Computer Science,Dr. Smith,1,Intro to Programming,3,Z
+5,George Brown,,5,,,,6,Physics I,3,
+9,Kevin Allen,,abc,4,Biology,Dr. Green,2,Data Structures,4,B
+16,Kevin Allen,laura.johnson11@example.com,3,1,Computer Science,Dr. Smith,4,Calculus I,4,B
+2,Kevin Allen,ALICE.JOHNSON@EXAMPLE.COM,3,1,Computer Science,Dr. Smith,2,Data Structures,4,b
+5,Mike Miller,,2,,,,6,Physics I,3,Z
+5,Tina Miller,,5,,,,6,Physics I,3,A
+22,Diana Lee,quinn.williams17@example.com,4,6,History,Dr. King,7,Modern Art,3, 
+23,Diana Lee,,5,8,Chemistry,Dr. White,6,Physics I,3,B
+13,George Brown,,3,3,Physics,Dr. Wilson,6,Physics I,3,Z
+19,Mike Miller,,2,7,Economics,Dr. Clark,8,Microeconomics,3, 
+1,Alice Johnson,mike.miller1@example.com,3,6,History,Dr. King,1,Intro to Programming,3,Z
+2,Diana Lee,ALICE.JOHNSON@EXAMPLE.COM,4,,,,2,Data Structures,4, 
+24,Tina Miller,tina.smith19@example.com,3,8,Chemistry,Dr. White,5,Linear Algebra,3, f

@@ -1,0 +1,34 @@
+[2025-12-15T18:11:01.500Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T18:11:01.503Z] 🚀 ETL PIPELINE: TITANIC DATASET (CHUNKED MODE)
+[2025-12-15T18:11:01.503Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T18:11:01.503Z] Start Time: 2025-12-15T18:11:01.503Z
+
+[2025-12-15T18:11:01.556Z] ✅ EXTRACT: Extracted 891 rows from Titanic dataset
+[2025-12-15T18:11:01.558Z] 
+[2025-12-15T18:11:01.559Z] 🔄 TRANSFORM: Starting Titanic data transformation...
+[2025-12-15T18:11:01.561Z] 
+📊 TRANSFORM SUMMARY:
+[2025-12-15T18:11:01.562Z] ✅ Valid records: 891
+[2025-12-15T18:11:01.562Z] ⚠️  Skipped records: 0
+[2025-12-15T18:11:01.562Z] 📌 Data quality issues:
+[2025-12-15T18:11:01.562Z]    - Missing Age values: 177
+[2025-12-15T18:11:01.563Z]    - Missing Cabin values: 687
+[2025-12-15T18:11:01.563Z]    - Missing Embarked values: 2
+[2025-12-15T18:11:01.563Z] ✅ Survival distribution: 342 survived, 549 perished
+[2025-12-15T18:11:01.564Z] 
+[2025-12-15T18:11:03.024Z] ✅ LOAD: Connected to database
+[2025-12-15T18:11:03.524Z] 📤 LOAD: Inserted batch 1 (100 rows) - Total: 100/891
+[2025-12-15T18:11:03.758Z] 📤 LOAD: Inserted batch 2 (100 rows) - Total: 200/891
+[2025-12-15T18:11:03.996Z] 📤 LOAD: Inserted batch 3 (100 rows) - Total: 300/891
+[2025-12-15T18:11:04.228Z] 📤 LOAD: Inserted batch 4 (100 rows) - Total: 400/891
+[2025-12-15T18:11:04.473Z] 📤 LOAD: Inserted batch 5 (100 rows) - Total: 500/891
+[2025-12-15T18:11:04.706Z] 📤 LOAD: Inserted batch 6 (100 rows) - Total: 600/891
+[2025-12-15T18:11:04.958Z] 📤 LOAD: Inserted batch 7 (100 rows) - Total: 700/891
+[2025-12-15T18:11:05.189Z] 📤 LOAD: Inserted batch 8 (100 rows) - Total: 800/891
+[2025-12-15T18:11:05.421Z] 📤 LOAD: Inserted batch 9 (91 rows) - Total: 891/891
+[2025-12-15T18:11:05.421Z] ✅ LOAD: Total 891 passengers inserted
+[2025-12-15T18:11:05.646Z] 
+[2025-12-15T18:11:05.646Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T18:11:05.646Z] ✅ ETL PIPELINE COMPLETE - TITANIC DATA LOADED
+[2025-12-15T18:11:05.647Z] End Time: 2025-12-15T18:11:05.647Z
+[2025-12-15T18:11:05.647Z] ═══════════════════════════════════════════════════════════

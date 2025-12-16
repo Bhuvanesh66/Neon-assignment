@@ -1,0 +1,280 @@
+[2025-12-15T13:58:22.806Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T13:58:22.820Z] 🚀 ETL PIPELINE START - Denormalized Student Enrollment Data
+[2025-12-15T13:58:22.821Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T13:58:22.821Z] CSV Path: ./data/messy.csv
+[2025-12-15T13:58:22.821Z] Start Time: 2025-12-15T13:58:22.821Z
+[2025-12-15T13:58:22.822Z] 
+[2025-12-15T13:58:22.844Z] ✅ EXTRACT: Extracted 50 rows from ./data/messy.csv
+[2025-12-15T13:58:22.846Z] 
+[2025-12-15T13:58:22.847Z] 🔄 TRANSFORM: Starting data transformation...
+[2025-12-15T13:58:22.848Z] 📌 TRANSFORM: Extracted Department 6 - History
+[2025-12-15T13:58:22.848Z] 👤 TRANSFORM: Extracted Student mike.miller1@example.com - Mike Miller
+[2025-12-15T13:58:22.848Z] 📚 TRANSFORM: Extracted Course 1 - Intro to Programming
+[2025-12-15T13:58:22.849Z] 📝 TRANSFORM: Extracted Enrollment - mike.miller1@example.com → Course 1
+[2025-12-15T13:58:22.849Z] 📌 TRANSFORM: Extracted Department 1 - Computer Science
+[2025-12-15T13:58:22.849Z] 👤 TRANSFORM: Extracted Student alice.johnson@example.com - Alice Johnson
+[2025-12-15T13:58:22.849Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 1
+[2025-12-15T13:58:22.850Z] ⚠️  TRANSFORM Row 3: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.850Z] 📚 TRANSFORM: Extracted Course 2 - Data Structures
+[2025-12-15T13:58:22.850Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 2
+[2025-12-15T13:58:22.850Z] 📌 TRANSFORM: Extracted Department 7 - Economics
+[2025-12-15T13:58:22.851Z] 👤 TRANSFORM: Extracted Student alice.hall2@example.com - Alice Hall
+[2025-12-15T13:58:22.851Z] 📚 TRANSFORM: Extracted Course 4 - Calculus I
+[2025-12-15T13:58:22.852Z] 📝 TRANSFORM: Extracted Enrollment - alice.hall2@example.com → Course 4
+[2025-12-15T13:58:22.852Z] ⚠️  TRANSFORM Row 5: Invalid grade 'Z' for Alice Johnson - setting to NULL
+[2025-12-15T13:58:22.852Z] ⚠️  TRANSFORM Row 5: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.853Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 1
+[2025-12-15T13:58:22.853Z] ⚠️  TRANSFORM Row 6: Invalid/missing email for Diana Lee - skipping
+[2025-12-15T13:58:22.853Z] 📌 TRANSFORM: Extracted Department 5 - Art
+[2025-12-15T13:58:22.853Z] 👤 TRANSFORM: Extracted Student nina.allen3@example.com - Nina Allen
+[2025-12-15T13:58:22.854Z] 📚 TRANSFORM: Extracted Course 7 - Modern Art
+[2025-12-15T13:58:22.854Z] 📝 TRANSFORM: Extracted Enrollment - nina.allen3@example.com → Course 7
+[2025-12-15T13:58:22.854Z] ⚠️  TRANSFORM Row 8: Invalid year '5' (must be 1-4) for Eve Smith - skipping
+[2025-12-15T13:58:22.854Z] ⚠️  TRANSFORM Row 9: Invalid grade 'E' for Frank Miller - setting to NULL
+[2025-12-15T13:58:22.855Z] 📚 TRANSFORM: Extracted Course 3 - Databases
+[2025-12-15T13:58:22.855Z] 📝 TRANSFORM: Extracted Enrollment - frank.miller@example.com → Course 3
+[2025-12-15T13:58:22.855Z] ⚠️  TRANSFORM Row 10: Invalid grade 'invalid' for George Brown - setting to NULL
+[2025-12-15T13:58:22.856Z] 📌 TRANSFORM: Extracted Department 4 - Biology
+[2025-12-15T13:58:22.856Z] 📝 TRANSFORM: Extracted Enrollment - george.brown@example.com → Course 2
+[2025-12-15T13:58:22.857Z] 👤 TRANSFORM: Extracted Student rachel.allen4@example.com - Rachel Allen
+[2025-12-15T13:58:22.857Z] 📝 TRANSFORM: Extracted Enrollment - rachel.allen4@example.com → Course 1
+[2025-12-15T13:58:22.858Z] ⚠️  TRANSFORM Row 12: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.858Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 1
+[2025-12-15T13:58:22.858Z] 📌 TRANSFORM: Extracted Department 2 - Mathematics
+[2025-12-15T13:58:22.859Z] 👤 TRANSFORM: Extracted Student rachel.brown5@example.com - Rachel Brown
+[2025-12-15T13:58:22.859Z] 📚 TRANSFORM: Extracted Course 5 - Linear Algebra
+[2025-12-15T13:58:22.859Z] 📝 TRANSFORM: Extracted Enrollment - rachel.brown5@example.com → Course 5
+[2025-12-15T13:58:22.860Z] 📌 TRANSFORM: Extracted Department 3 - Physics
+[2025-12-15T13:58:22.860Z] 👤 TRANSFORM: Extracted Student bob.allen6@example.com - Bob Allen
+[2025-12-15T13:58:22.860Z] 📚 TRANSFORM: Extracted Course 6 - Physics I
+[2025-12-15T13:58:22.860Z] 📝 TRANSFORM: Extracted Enrollment - bob.allen6@example.com → Course 6
+[2025-12-15T13:58:22.861Z] ⚠️  TRANSFORM Row 15: Invalid grade 'g' for Kevin Brown - setting to NULL
+[2025-12-15T13:58:22.861Z] 👤 TRANSFORM: Extracted Student kevin.brown7@example.com - Kevin Brown
+[2025-12-15T13:58:22.861Z] 📝 TRANSFORM: Extracted Enrollment - kevin.brown7@example.com → Course 7
+[2025-12-15T13:58:22.861Z] 👤 TRANSFORM: Extracted Student laura.johnson11@example.com - Laura Johnson
+[2025-12-15T13:58:22.862Z] 📝 TRANSFORM: Extracted Enrollment - laura.johnson11@example.com → Course 3
+[2025-12-15T13:58:22.862Z] ⚠️  TRANSFORM Row 17: Duplicate student email 'laura.johnson11@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.862Z] 📝 TRANSFORM: Extracted Enrollment - laura.johnson11@example.com → Course 4
+[2025-12-15T13:58:22.862Z] 👤 TRANSFORM: Extracted Student jane.miller10@example.com - Jane Miller
+[2025-12-15T13:58:22.863Z] 📝 TRANSFORM: Extracted Enrollment - jane.miller10@example.com → Course 7
+[2025-12-15T13:58:22.863Z] ⚠️  TRANSFORM Row 19: Duplicate student email 'jane.miller10@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.863Z] 📝 TRANSFORM: Extracted Enrollment - jane.miller10@example.com → Course 1
+[2025-12-15T13:58:22.864Z] 👤 TRANSFORM: Extracted Student kevin.davis24@example.com - Kevin Davis
+[2025-12-15T13:58:22.864Z] 📚 TRANSFORM: Extracted Course 8 - Microeconomics
+[2025-12-15T13:58:22.864Z] 📝 TRANSFORM: Extracted Enrollment - kevin.davis24@example.com → Course 8
+[2025-12-15T13:58:22.865Z] 📝 TRANSFORM: Extracted Enrollment - kevin.davis24@example.com → Course 2
+[2025-12-15T13:58:22.865Z] 👤 TRANSFORM: Extracted Student quinn.williams17@example.com - Quinn Williams
+[2025-12-15T13:58:22.865Z] 📝 TRANSFORM: Extracted Enrollment - quinn.williams17@example.com → Course 1
+[2025-12-15T13:58:22.865Z] ⚠️  TRANSFORM Row 23: Duplicate student email 'quinn.williams17@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.866Z] 📝 TRANSFORM: Extracted Enrollment - quinn.williams17@example.com → Course 7
+[2025-12-15T13:58:22.866Z] 📌 TRANSFORM: Extracted Department 8 - Chemistry
+[2025-12-15T13:58:22.866Z] 👤 TRANSFORM: Extracted Student tina.smith19@example.com - Tina Smith
+[2025-12-15T13:58:22.866Z] 📝 TRANSFORM: Extracted Enrollment - tina.smith19@example.com → Course 6
+[2025-12-15T13:58:22.867Z] 📝 TRANSFORM: Extracted Enrollment - tina.smith19@example.com → Course 5
+[2025-12-15T13:58:22.867Z] 👤 TRANSFORM: Extracted Student laura.lee30@example.com - Laura Lee
+[2025-12-15T13:58:22.867Z] 📝 TRANSFORM: Extracted Enrollment - laura.lee30@example.com → Course 2
+[2025-12-15T13:58:22.867Z] ⚠️  TRANSFORM Row 27: Duplicate student email 'laura.lee30@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.868Z] 📝 TRANSFORM: Extracted Enrollment - laura.lee30@example.com → Course 3
+[2025-12-15T13:58:22.868Z] ⚠️  TRANSFORM Row 28: Invalid grade 'e' for Oscar Davis - setting to NULL
+[2025-12-15T13:58:22.868Z] 👤 TRANSFORM: Extracted Student oscar.davis34@example.com - Oscar Davis
+[2025-12-15T13:58:22.868Z] 📝 TRANSFORM: Extracted Enrollment - oscar.davis34@example.com → Course 1
+[2025-12-15T13:58:22.868Z] ⚠️  TRANSFORM Row 29: Invalid/missing email for Oscar Davis - skipping
+[2025-12-15T13:58:22.869Z] 👤 TRANSFORM: Extracted Student nina.johnson33@example.com - Nina Johnson
+[2025-12-15T13:58:22.869Z] 📝 TRANSFORM: Extracted Enrollment - nina.johnson33@example.com → Course 7
+[2025-12-15T13:58:22.869Z] 📝 TRANSFORM: Extracted Enrollment - nina.johnson33@example.com → Course 8
+[2025-12-15T13:58:22.869Z] ⚠️  TRANSFORM Row 32: Invalid/missing email for Mike Miller - skipping
+[2025-12-15T13:58:22.869Z] ⚠️  TRANSFORM Row 33: Invalid/missing email for ALICE JOHNSON - skipping
+[2025-12-15T13:58:22.870Z] ⚠️  TRANSFORM Row 34: Duplicate student email 'bob.allen6@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.870Z] 📝 TRANSFORM: Extracted Enrollment - bob.allen6@example.com → Course 6
+[2025-12-15T13:58:22.870Z] ⚠️  TRANSFORM Row 35: Duplicate student email 'kevin.davis24@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.870Z] 📝 TRANSFORM: Extracted Enrollment - kevin.davis24@example.com → Course 2
+[2025-12-15T13:58:22.871Z] 📝 TRANSFORM: Extracted Enrollment - kevin.davis24@example.com → Course 8
+[2025-12-15T13:58:22.871Z] ⚠️  TRANSFORM Row 37: Invalid grade 'Z' for Mike Miller - setting to NULL
+[2025-12-15T13:58:22.871Z] ⚠️  TRANSFORM Row 37: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.871Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 1
+[2025-12-15T13:58:22.872Z] ⚠️  TRANSFORM Row 38: Invalid year '5' (must be 1-4) for George Brown - skipping
+[2025-12-15T13:58:22.872Z] ⚠️  TRANSFORM Row 39: Invalid/missing email for Kevin Allen - skipping
+[2025-12-15T13:58:22.872Z] ⚠️  TRANSFORM Row 40: Duplicate student email 'laura.johnson11@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.872Z] 📝 TRANSFORM: Extracted Enrollment - laura.johnson11@example.com → Course 4
+[2025-12-15T13:58:22.873Z] ⚠️  TRANSFORM Row 41: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.873Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 2
+[2025-12-15T13:58:22.873Z] ⚠️  TRANSFORM Row 42: Invalid grade 'Z' for Mike Miller - setting to NULL
+[2025-12-15T13:58:22.873Z] ⚠️  TRANSFORM Row 42: Invalid/missing email for Mike Miller - skipping
+[2025-12-15T13:58:22.874Z] ⚠️  TRANSFORM Row 43: Invalid year '5' (must be 1-4) for Tina Miller - skipping
+[2025-12-15T13:58:22.874Z] ⚠️  TRANSFORM Row 44: Duplicate student email 'quinn.williams17@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.874Z] 📝 TRANSFORM: Extracted Enrollment - quinn.williams17@example.com → Course 7
+[2025-12-15T13:58:22.875Z] ⚠️  TRANSFORM Row 45: Invalid year '5' (must be 1-4) for Diana Lee - skipping
+[2025-12-15T13:58:22.875Z] ⚠️  TRANSFORM Row 46: Invalid grade 'Z' for George Brown - setting to NULL
+[2025-12-15T13:58:22.875Z] ⚠️  TRANSFORM Row 46: Invalid/missing email for George Brown - skipping
+[2025-12-15T13:58:22.875Z] ⚠️  TRANSFORM Row 47: Invalid/missing email for Mike Miller - skipping
+[2025-12-15T13:58:22.877Z] ⚠️  TRANSFORM Row 48: Invalid grade 'Z' for Alice Johnson - setting to NULL
+[2025-12-15T13:58:22.878Z] ⚠️  TRANSFORM Row 48: Duplicate student email 'mike.miller1@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.878Z] 📝 TRANSFORM: Extracted Enrollment - mike.miller1@example.com → Course 1
+[2025-12-15T13:58:22.878Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 2
+[2025-12-15T13:58:22.878Z] ⚠️  TRANSFORM Row 50: Duplicate student email 'tina.smith19@example.com' - keeping first occurrence
+[2025-12-15T13:58:22.879Z] 📝 TRANSFORM: Extracted Enrollment - tina.smith19@example.com → Course 5
+[2025-12-15T13:58:22.879Z] 
+📊 TRANSFORM SUMMARY:
+[2025-12-15T13:58:22.879Z] ✅ Extracted 8 unique departments
+[2025-12-15T13:58:22.880Z] ✅ Extracted 16 unique students
+[2025-12-15T13:58:22.880Z] ✅ Extracted 8 unique courses
+[2025-12-15T13:58:22.880Z] ✅ Extracted 38 enrollments
+[2025-12-15T13:58:22.880Z] ⚠️  Skipped 12 invalid rows
+[2025-12-15T13:58:22.880Z] Errors: Row 6: Invalid/missing email, Row 8: Invalid year, Row 29: Invalid/missing email, Row 32: Invalid/missing email, Row 33: Invalid/missing email, Row 38: Invalid year, Row 39: Invalid/missing email, Row 42: Invalid/missing email, Row 43: Invalid year, Row 45: Invalid year, Row 46: Invalid/missing email, Row 47: Invalid/missing email
+
+[2025-12-15T13:58:22.881Z] 
+[2025-12-15T13:58:25.165Z] ✅ LOAD: Connected to database
+[2025-12-15T13:58:25.165Z] 📤 LOAD: Loading departments...
+[2025-12-15T13:58:27.271Z] ✅ LOAD: 8/8 departments inserted
+[2025-12-15T13:58:27.271Z] 📤 LOAD: Loading students...
+[2025-12-15T13:58:31.508Z] ✅ LOAD: 0 students inserted, 16 duplicates skipped
+[2025-12-15T13:58:31.508Z] 📤 LOAD: Loading courses...
+[2025-12-15T13:58:33.619Z] ✅ LOAD: 0 courses inserted, 8 duplicates skipped
+[2025-12-15T13:58:33.620Z] 📤 LOAD: Loading enrollments...
+[2025-12-15T13:58:33.621Z] ✅ LOAD: 0 enrollments inserted, 0 failed
+[2025-12-15T13:58:33.916Z] ✅ LOAD: Database connection closed
+[2025-12-15T13:58:33.916Z] 
+[2025-12-15T13:58:33.916Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T13:58:33.917Z] ✅ ETL PIPELINE COMPLETE - SUCCESS
+[2025-12-15T13:58:33.917Z] End Time: 2025-12-15T13:58:33.917Z
+[2025-12-15T13:58:33.917Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T13:58:58.328Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T13:58:58.330Z] 🚀 ETL PIPELINE START - Denormalized Student Enrollment Data
+[2025-12-15T13:58:58.331Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T13:58:58.331Z] CSV Path: ./data/messy.csv
+[2025-12-15T13:58:58.331Z] Start Time: 2025-12-15T13:58:58.331Z
+[2025-12-15T13:58:58.332Z] 
+[2025-12-15T13:58:58.350Z] ✅ EXTRACT: Extracted 50 rows from ./data/messy.csv
+[2025-12-15T13:58:58.352Z] 
+[2025-12-15T13:58:58.353Z] 🔄 TRANSFORM: Starting data transformation...
+[2025-12-15T13:58:58.353Z] 📌 TRANSFORM: Extracted Department 6 - History
+[2025-12-15T13:58:58.354Z] 👤 TRANSFORM: Extracted Student mike.miller1@example.com - Mike Miller
+[2025-12-15T13:58:58.354Z] 📚 TRANSFORM: Extracted Course 1 - Intro to Programming
+[2025-12-15T13:58:58.354Z] 📝 TRANSFORM: Extracted Enrollment - mike.miller1@example.com → Course 1
+[2025-12-15T13:58:58.355Z] 📌 TRANSFORM: Extracted Department 1 - Computer Science
+[2025-12-15T13:58:58.355Z] 👤 TRANSFORM: Extracted Student alice.johnson@example.com - Alice Johnson
+[2025-12-15T13:58:58.355Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 1
+[2025-12-15T13:58:58.355Z] ⚠️  TRANSFORM Row 3: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.356Z] 📚 TRANSFORM: Extracted Course 2 - Data Structures
+[2025-12-15T13:58:58.356Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 2
+[2025-12-15T13:58:58.356Z] 📌 TRANSFORM: Extracted Department 7 - Economics
+[2025-12-15T13:58:58.357Z] 👤 TRANSFORM: Extracted Student alice.hall2@example.com - Alice Hall
+[2025-12-15T13:58:58.357Z] 📚 TRANSFORM: Extracted Course 4 - Calculus I
+[2025-12-15T13:58:58.357Z] 📝 TRANSFORM: Extracted Enrollment - alice.hall2@example.com → Course 4
+[2025-12-15T13:58:58.358Z] ⚠️  TRANSFORM Row 5: Invalid grade 'Z' for Alice Johnson - setting to NULL
+[2025-12-15T13:58:58.358Z] ⚠️  TRANSFORM Row 5: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.358Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 1
+[2025-12-15T13:58:58.358Z] ⚠️  TRANSFORM Row 6: Invalid/missing email for Diana Lee - skipping
+[2025-12-15T13:58:58.359Z] 📌 TRANSFORM: Extracted Department 5 - Art
+[2025-12-15T13:58:58.359Z] 👤 TRANSFORM: Extracted Student nina.allen3@example.com - Nina Allen
+[2025-12-15T13:58:58.359Z] 📚 TRANSFORM: Extracted Course 7 - Modern Art
+[2025-12-15T13:58:58.359Z] 📝 TRANSFORM: Extracted Enrollment - nina.allen3@example.com → Course 7
+[2025-12-15T13:58:58.360Z] ⚠️  TRANSFORM Row 8: Invalid year '5' (must be 1-4) for Eve Smith - skipping
+[2025-12-15T13:58:58.360Z] ⚠️  TRANSFORM Row 9: Invalid grade 'E' for Frank Miller - setting to NULL
+[2025-12-15T13:58:58.360Z] 📚 TRANSFORM: Extracted Course 3 - Databases
+[2025-12-15T13:58:58.361Z] 📝 TRANSFORM: Extracted Enrollment - frank.miller@example.com → Course 3
+[2025-12-15T13:58:58.361Z] ⚠️  TRANSFORM Row 10: Invalid grade 'invalid' for George Brown - setting to NULL
+[2025-12-15T13:58:58.361Z] 📌 TRANSFORM: Extracted Department 4 - Biology
+[2025-12-15T13:58:58.361Z] 📝 TRANSFORM: Extracted Enrollment - george.brown@example.com → Course 2
+[2025-12-15T13:58:58.362Z] 👤 TRANSFORM: Extracted Student rachel.allen4@example.com - Rachel Allen
+[2025-12-15T13:58:58.362Z] 📝 TRANSFORM: Extracted Enrollment - rachel.allen4@example.com → Course 1
+[2025-12-15T13:58:58.362Z] ⚠️  TRANSFORM Row 12: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.363Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 1
+[2025-12-15T13:58:58.363Z] 📌 TRANSFORM: Extracted Department 2 - Mathematics
+[2025-12-15T13:58:58.363Z] 👤 TRANSFORM: Extracted Student rachel.brown5@example.com - Rachel Brown
+[2025-12-15T13:58:58.363Z] 📚 TRANSFORM: Extracted Course 5 - Linear Algebra
+[2025-12-15T13:58:58.364Z] 📝 TRANSFORM: Extracted Enrollment - rachel.brown5@example.com → Course 5
+[2025-12-15T13:58:58.364Z] 📌 TRANSFORM: Extracted Department 3 - Physics
+[2025-12-15T13:58:58.364Z] 👤 TRANSFORM: Extracted Student bob.allen6@example.com - Bob Allen
+[2025-12-15T13:58:58.364Z] 📚 TRANSFORM: Extracted Course 6 - Physics I
+[2025-12-15T13:58:58.365Z] 📝 TRANSFORM: Extracted Enrollment - bob.allen6@example.com → Course 6
+[2025-12-15T13:58:58.365Z] ⚠️  TRANSFORM Row 15: Invalid grade 'g' for Kevin Brown - setting to NULL
+[2025-12-15T13:58:58.365Z] 👤 TRANSFORM: Extracted Student kevin.brown7@example.com - Kevin Brown
+[2025-12-15T13:58:58.365Z] 📝 TRANSFORM: Extracted Enrollment - kevin.brown7@example.com → Course 7
+[2025-12-15T13:58:58.366Z] 👤 TRANSFORM: Extracted Student laura.johnson11@example.com - Laura Johnson
+[2025-12-15T13:58:58.366Z] 📝 TRANSFORM: Extracted Enrollment - laura.johnson11@example.com → Course 3
+[2025-12-15T13:58:58.366Z] ⚠️  TRANSFORM Row 17: Duplicate student email 'laura.johnson11@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.366Z] 📝 TRANSFORM: Extracted Enrollment - laura.johnson11@example.com → Course 4
+[2025-12-15T13:58:58.367Z] 👤 TRANSFORM: Extracted Student jane.miller10@example.com - Jane Miller
+[2025-12-15T13:58:58.367Z] 📝 TRANSFORM: Extracted Enrollment - jane.miller10@example.com → Course 7
+[2025-12-15T13:58:58.367Z] ⚠️  TRANSFORM Row 19: Duplicate student email 'jane.miller10@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.367Z] 📝 TRANSFORM: Extracted Enrollment - jane.miller10@example.com → Course 1
+[2025-12-15T13:58:58.368Z] 👤 TRANSFORM: Extracted Student kevin.davis24@example.com - Kevin Davis
+[2025-12-15T13:58:58.368Z] 📚 TRANSFORM: Extracted Course 8 - Microeconomics
+[2025-12-15T13:58:58.368Z] 📝 TRANSFORM: Extracted Enrollment - kevin.davis24@example.com → Course 8
+[2025-12-15T13:58:58.368Z] 📝 TRANSFORM: Extracted Enrollment - kevin.davis24@example.com → Course 2
+[2025-12-15T13:58:58.368Z] 👤 TRANSFORM: Extracted Student quinn.williams17@example.com - Quinn Williams
+[2025-12-15T13:58:58.369Z] 📝 TRANSFORM: Extracted Enrollment - quinn.williams17@example.com → Course 1
+[2025-12-15T13:58:58.369Z] ⚠️  TRANSFORM Row 23: Duplicate student email 'quinn.williams17@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.369Z] 📝 TRANSFORM: Extracted Enrollment - quinn.williams17@example.com → Course 7
+[2025-12-15T13:58:58.369Z] 📌 TRANSFORM: Extracted Department 8 - Chemistry
+[2025-12-15T13:58:58.370Z] 👤 TRANSFORM: Extracted Student tina.smith19@example.com - Tina Smith
+[2025-12-15T13:58:58.370Z] 📝 TRANSFORM: Extracted Enrollment - tina.smith19@example.com → Course 6
+[2025-12-15T13:58:58.370Z] 📝 TRANSFORM: Extracted Enrollment - tina.smith19@example.com → Course 5
+[2025-12-15T13:58:58.371Z] 👤 TRANSFORM: Extracted Student laura.lee30@example.com - Laura Lee
+[2025-12-15T13:58:58.371Z] 📝 TRANSFORM: Extracted Enrollment - laura.lee30@example.com → Course 2
+[2025-12-15T13:58:58.371Z] ⚠️  TRANSFORM Row 27: Duplicate student email 'laura.lee30@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.371Z] 📝 TRANSFORM: Extracted Enrollment - laura.lee30@example.com → Course 3
+[2025-12-15T13:58:58.372Z] ⚠️  TRANSFORM Row 28: Invalid grade 'e' for Oscar Davis - setting to NULL
+[2025-12-15T13:58:58.372Z] 👤 TRANSFORM: Extracted Student oscar.davis34@example.com - Oscar Davis
+[2025-12-15T13:58:58.373Z] 📝 TRANSFORM: Extracted Enrollment - oscar.davis34@example.com → Course 1
+[2025-12-15T13:58:58.373Z] ⚠️  TRANSFORM Row 29: Invalid/missing email for Oscar Davis - skipping
+[2025-12-15T13:58:58.374Z] 👤 TRANSFORM: Extracted Student nina.johnson33@example.com - Nina Johnson
+[2025-12-15T13:58:58.374Z] 📝 TRANSFORM: Extracted Enrollment - nina.johnson33@example.com → Course 7
+[2025-12-15T13:58:58.374Z] 📝 TRANSFORM: Extracted Enrollment - nina.johnson33@example.com → Course 8
+[2025-12-15T13:58:58.375Z] ⚠️  TRANSFORM Row 32: Invalid/missing email for Mike Miller - skipping
+[2025-12-15T13:58:58.375Z] ⚠️  TRANSFORM Row 33: Invalid/missing email for ALICE JOHNSON - skipping
+[2025-12-15T13:58:58.375Z] ⚠️  TRANSFORM Row 34: Duplicate student email 'bob.allen6@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.375Z] 📝 TRANSFORM: Extracted Enrollment - bob.allen6@example.com → Course 6
+[2025-12-15T13:58:58.376Z] ⚠️  TRANSFORM Row 35: Duplicate student email 'kevin.davis24@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.376Z] 📝 TRANSFORM: Extracted Enrollment - kevin.davis24@example.com → Course 2
+[2025-12-15T13:58:58.376Z] 📝 TRANSFORM: Extracted Enrollment - kevin.davis24@example.com → Course 8
+[2025-12-15T13:58:58.376Z] ⚠️  TRANSFORM Row 37: Invalid grade 'Z' for Mike Miller - setting to NULL
+[2025-12-15T13:58:58.377Z] ⚠️  TRANSFORM Row 37: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.377Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 1
+[2025-12-15T13:58:58.377Z] ⚠️  TRANSFORM Row 38: Invalid year '5' (must be 1-4) for George Brown - skipping
+[2025-12-15T13:58:58.377Z] ⚠️  TRANSFORM Row 39: Invalid/missing email for Kevin Allen - skipping
+[2025-12-15T13:58:58.378Z] ⚠️  TRANSFORM Row 40: Duplicate student email 'laura.johnson11@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.378Z] 📝 TRANSFORM: Extracted Enrollment - laura.johnson11@example.com → Course 4
+[2025-12-15T13:58:58.378Z] ⚠️  TRANSFORM Row 41: Duplicate student email 'alice.johnson@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.379Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 2
+[2025-12-15T13:58:58.379Z] ⚠️  TRANSFORM Row 42: Invalid grade 'Z' for Mike Miller - setting to NULL
+[2025-12-15T13:58:58.379Z] ⚠️  TRANSFORM Row 42: Invalid/missing email for Mike Miller - skipping
+[2025-12-15T13:58:58.379Z] ⚠️  TRANSFORM Row 43: Invalid year '5' (must be 1-4) for Tina Miller - skipping
+[2025-12-15T13:58:58.380Z] ⚠️  TRANSFORM Row 44: Duplicate student email 'quinn.williams17@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.380Z] 📝 TRANSFORM: Extracted Enrollment - quinn.williams17@example.com → Course 7
+[2025-12-15T13:58:58.380Z] ⚠️  TRANSFORM Row 45: Invalid year '5' (must be 1-4) for Diana Lee - skipping
+[2025-12-15T13:58:58.381Z] ⚠️  TRANSFORM Row 46: Invalid grade 'Z' for George Brown - setting to NULL
+[2025-12-15T13:58:58.381Z] ⚠️  TRANSFORM Row 46: Invalid/missing email for George Brown - skipping
+[2025-12-15T13:58:58.381Z] ⚠️  TRANSFORM Row 47: Invalid/missing email for Mike Miller - skipping
+[2025-12-15T13:58:58.381Z] ⚠️  TRANSFORM Row 48: Invalid grade 'Z' for Alice Johnson - setting to NULL
+[2025-12-15T13:58:58.382Z] ⚠️  TRANSFORM Row 48: Duplicate student email 'mike.miller1@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.382Z] 📝 TRANSFORM: Extracted Enrollment - mike.miller1@example.com → Course 1
+[2025-12-15T13:58:58.382Z] 📝 TRANSFORM: Extracted Enrollment - alice.johnson@example.com → Course 2
+[2025-12-15T13:58:58.383Z] ⚠️  TRANSFORM Row 50: Duplicate student email 'tina.smith19@example.com' - keeping first occurrence
+[2025-12-15T13:58:58.383Z] 📝 TRANSFORM: Extracted Enrollment - tina.smith19@example.com → Course 5
+[2025-12-15T13:58:58.384Z] 
+📊 TRANSFORM SUMMARY:
+[2025-12-15T13:58:58.384Z] ✅ Extracted 8 unique departments
+[2025-12-15T13:58:58.384Z] ✅ Extracted 16 unique students
+[2025-12-15T13:58:58.385Z] ✅ Extracted 8 unique courses
+[2025-12-15T13:58:58.385Z] ✅ Extracted 38 enrollments
+[2025-12-15T13:58:58.385Z] ⚠️  Skipped 12 invalid rows
+[2025-12-15T13:58:58.386Z] Errors: Row 6: Invalid/missing email, Row 8: Invalid year, Row 29: Invalid/missing email, Row 32: Invalid/missing email, Row 33: Invalid/missing email, Row 38: Invalid year, Row 39: Invalid/missing email, Row 42: Invalid/missing email, Row 43: Invalid year, Row 45: Invalid year, Row 46: Invalid/missing email, Row 47: Invalid/missing email
+
+[2025-12-15T13:58:58.386Z] 
+[2025-12-15T13:58:59.909Z] ✅ LOAD: Connected to database
+[2025-12-15T13:58:59.909Z] 📤 LOAD: Loading departments...
+[2025-12-15T13:59:01.947Z] ✅ LOAD: 8/8 departments inserted
+[2025-12-15T13:59:01.948Z] 📤 LOAD: Loading students...
+[2025-12-15T13:59:05.725Z] ✅ LOAD: 0 students inserted, 16 duplicates skipped
+[2025-12-15T13:59:05.726Z] 📤 LOAD: Loading courses...
+[2025-12-15T13:59:08.141Z] ✅ LOAD: 0 courses inserted, 8 duplicates skipped
+[2025-12-15T13:59:08.141Z] 📤 LOAD: Loading enrollments...
+[2025-12-15T13:59:08.142Z] ✅ LOAD: 0 enrollments inserted, 0 failed
+[2025-12-15T13:59:08.356Z] ✅ LOAD: Database connection closed
+[2025-12-15T13:59:08.356Z] 
+[2025-12-15T13:59:08.356Z] ═══════════════════════════════════════════════════════════
+[2025-12-15T13:59:08.357Z] ✅ ETL PIPELINE COMPLETE - SUCCESS
+[2025-12-15T13:59:08.357Z] End Time: 2025-12-15T13:59:08.357Z
+[2025-12-15T13:59:08.357Z] ═══════════════════════════════════════════════════════════
