@@ -1,3 +1,5 @@
+[Notion Documentation](https://www.notion.so/Data-Engineering-Assignment-Complete-Documentation-2ca3328f4a6a80ecb2ecdd2836081cee?source=copy_link)
+
 # Software Engineering Intern Assignment (Backend)
 
 ## Overview
@@ -234,11 +236,3 @@ All deliverables are fully functional and include logging, error handling, and v
 
 - **Challenges**: Handling messy data, API rate limits in Google Sheets, optimizing queries.
 - **Improvements**: Add incremental ETL, more robust error handling, dashboard integration.
-
-## License
-
-This project is for educational purposes as part of the Software Engineering Intern Assignment.
-
-## Contact
-
-For questions, refer to the Notion pages linked in each task or contact the project maintainer.
